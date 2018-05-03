@@ -9,6 +9,9 @@ Welcome to the fahrradversicherung wiki!
 
 (Vision, Mission, Strategie)
 
+> „Was wäre, wenn das gesamte Wissen der Menschheit jedem frei zugänglich gemacht würde?“
+(Wikipedia Vision)
+
 Personas
 
 [[Persona Vorlage]]
