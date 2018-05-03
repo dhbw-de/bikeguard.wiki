@@ -6,8 +6,8 @@ Vision
 
 Personas
 
-[Persona Vorlage]
+[[Persona Vorlage]]
 
 User Stories
 
-[User Story Vorlage]
+[[User Story Vorlage]]
