@@ -17,6 +17,10 @@ Mission: Wissen im Internet frei für alle Menschen verfügbar machen
 
 Strategie: Kostenloser Zugang, Netzwerkeffekt nutzen, Spendenaktionen
 
+Business Canvas 
+
+[[Business Canvas]]
+
 Personas
 
 [[Persona Vorlage]]
