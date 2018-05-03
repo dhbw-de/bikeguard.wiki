@@ -12,7 +12,8 @@ Welcome to the fahrradversicherung wiki!
 > „Was wäre, wenn das gesamte Wissen der Menschheit jedem frei zugänglich gemacht würde?“
 (Wikipedia Vision)
 
-Mission: Wissen im Internet frei verfügbar machen
+Mission: Wissen im Internet frei für alle Menschen verfügbar machen
+(What, How, Whom for, What value)
 
 Strategie: Kostenloser Zugang, Netzwerkeffekt nutzen, Spendenaktionen
 
