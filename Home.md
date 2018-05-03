@@ -5,6 +5,8 @@ Welcome to the fahrradversicherung wiki!
 * **How?** : Wie erreichen wir das? Wie unterscheiden wir uns von allen anderen?
 * **What?** : Und was sind unsere Produkte?
 
+> Wir stellen den Status Quo in Frage und denken anders (=Why). Unsere Produkte überzeugen durch intuitive Benutzerführung und überragendes Design (=How). Wir produzieren Computer (=What). 
+
 (Vision, Mission, Strategie)
 
 Personas
