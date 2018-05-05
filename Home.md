@@ -1,6 +1,6 @@
 Welcome to the fahrradversicherung wiki!
 
-
+[[Steckbrief]]
 
 Business Canvas 
 
