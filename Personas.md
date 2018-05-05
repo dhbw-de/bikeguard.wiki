@@ -4,7 +4,7 @@ Image, Name  | Demographics                                   |   Psychographics
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
 -------------|------------------------------------------------|---------------------|----------------------
-![photo](https://cdn.pixabay.com/photo/2013/07/18/20/24/baby-164897_1280.jpg) , Sabrina  | 30, Stadt, Mutter in Erziehungszeit, 4000, Marketingbeauftragte , durch Beruf und Alter viel Kontakt mit Internet  | Aktiv,  Nachhaltig, Naturverbunden durch Kindheit im Schwarzwald, Familienmensch | Mobilität, Schnelligkeit, Sicherheit für das Kind
+![photo](https://cdn.pixabay.com/photo/2013/07/18/20/24/baby-164897_1280.jpg) , Sabrina  | 30, Stadt, Mutter in Erziehungszeit, 4000, Marketingbeauftragte , durch Beruf und Alter viel Kontakt mit Internet  | Aktiv,  Nachhaltig, Naturverbunden durch Kindheit im Schwarzwald, Familienmensch | Mobilität, Schnelligkeit, Sicherheit für das Kind, hat Angst vor Vermögenseinbußen durch Diebstähle
 
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
