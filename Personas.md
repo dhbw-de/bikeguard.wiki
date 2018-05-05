@@ -18,7 +18,7 @@ Image, Name  | Demographics                                   |   Psychographics
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
 -------------|------------------------------------------------|---------------------|----------------------
-![photo](https://images.pexels.com/photos/769772/pexels-photo-769772.jpeg?auto=compress&cs=tinysrgb&h=350) , Name  | Age, Location, Occupation, Income, Experience, Web Behavior  | Attitude, Values, Fears | Need, Goal
+![photo](https://cdn.pixabay.com/photo/2015/04/30/21/14/paracycling-747473_960_720.jpg) , Maximilian  | 30, Innenstadt, Kaufmann, 2000 Netto, Aktiver Internetnutzer | Mobilität, Selbständigkeit, Angst vor sozialer Ausgrenzung | Teilhabe am Leben
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
 -------------|------------------------------------------------|---------------------|----------------------
