@@ -10,6 +10,5 @@ Personas
 
 [[Personas]]
 
-User Stories
+Epics
 
-[[User Stories]]
